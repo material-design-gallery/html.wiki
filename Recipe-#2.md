@@ -1,1 +1,1 @@
-![画像の説明](/images/recipe_2.png)
+![Recipe #2 UI Image](/images/recipe_2.png)
