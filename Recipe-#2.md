@@ -1,1 +1,1 @@
-![Recipe #2 UI Image](images/recipe_2.png)
+![Recipe #2 UI Image](images/recipe_2.png?hoge=1)
