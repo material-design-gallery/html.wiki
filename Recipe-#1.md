@@ -1,1 +1,1 @@
-![画像の説明](images/recipe_1.png)
+!(images/recipe_1.png)
