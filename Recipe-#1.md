@@ -1,1 +1,1 @@
-!(images/recipe_1.png)
+(images/recipe_1.png)
