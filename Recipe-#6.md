@@ -1,0 +1,1 @@
+![Recipe #6 UI Image](images/recipe_6.png)
